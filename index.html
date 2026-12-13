@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бердиева Рима — Кыргыз тили жана адабияты</title>
+<meta name="description" content="Кыргыз тили жана адабияты мугалими Бердиева Рима менен сабактар. Кыргызча · Русский · English · Türkçe">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap&subset=cyrillic-ext,latin-ext" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%23a3211f'/%3E%3Ccircle cx='50' cy='50' r='18' fill='none' stroke='%23e2b85c' stroke-width='6'/%3E%3C/svg%3E">
+<style>
+:root{
+  --cream:#f8f2e7; --paper:#fffaf1; --ink:#1f1a17; --muted:#6b5f55;
+  --red:#a3211f; --red-dark:#7d1716; --gold:#c99a3e; --gold-light:#e2b85c;
+  --line:#e6dccb; --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:16px}
+h1,h2,h3{font-family:'Lora',Georgia,serif;line-height:1.2;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(248,242,231,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:'Lora',serif;font-size:1.15rem;display:block;line-height:1.1}
+.brand small{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.links{display:flex;gap:26px;list-style:none}
+.links a{text-decoration:none;font-size:.92rem;font-weight:500;color:var(--muted);transition:color .2s}
+.links a:hover{color:var(--red)}
+.langs{display:flex;gap:4px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px}
+.langs button{border:0;background:none;font:600 .75rem 'Montserrat',sans-serif;padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.langs button.on{background:var(--red);color:#fff}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:6px}
+.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% 10%,#f3e2c2 0%,transparent 60%),var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:88px;padding-bottom:96px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}
+.hero h1{font-size:clamp(2.3rem,5vw,3.8rem);margin:18px 0 20px}
+.hero h1 em{font-style:italic;color:var(--red)}
+.hero p{font-size:1.08rem;color:var(--muted);max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.primary{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(163,33,31,.6)}
+.btn.primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn.ghost{border:1.5px solid var(--ink);color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.emblem{position:relative;aspect-ratio:1;max-width:420px;width:100%;margin-left:auto}
+.emblem svg{width:100%;height:100%;animation:spin 120s linear infinite}
+.emblem .letters{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Lora',serif;font-size:clamp(2.4rem,5vw,3.4rem);font-weight:700;color:var(--red);letter-spacing:.08em}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.emblem svg{animation:none}}
+
+/* sections */
+section{padding:96px 0}
+.head{max-width:680px;margin-bottom:52px}
+.head h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin-top:14px}
+.head p{color:var(--muted);margin-top:14px;font-size:1.02rem}
+.ornament-line{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='14'%3E%3Cpath d='M0 7h8l4-5 4 5-4 5-4-5M16 7h8l4-5 4 5-4 5-4-5M32 7h8' fill='none' stroke='%23c99a3e' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x center;opacity:.7}
+
+/* about */
+.about{background:var(--paper)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:var(--radius);background:linear-gradient(160deg,var(--red) 0%,var(--red-dark) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:32px;overflow:hidden}
+.portrait:after{content:"";position:absolute;inset:14px;border:1.5px solid rgba(226,184,92,.55);border-radius:12px;pointer-events:none}
+.portrait .mono{font-family:'Lora',serif;font-size:4.5rem;font-weight:700;color:var(--gold-light);line-height:1}
+.portrait .nm{font-family:'Lora',serif;font-size:1.5rem;margin-top:18px}
+.portrait .rl{font-size:.85rem;opacity:.85;margin-top:6px}
+.about-text p{color:var(--muted);margin-bottom:16px;font-size:1.03rem}
+.quote{margin-top:28px;padding:22px 26px;border-left:3px solid var(--gold);background:var(--cream);border-radius:0 12px 12px 0;font-family:'Lora',serif;font-style:italic;font-size:1.12rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(31,26,23,.35)}
+.card .big{font-family:'Lora',serif;font-size:2.4rem;font-weight:700;color:var(--red);line-height:1;margin-bottom:16px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem}
+
+.alpha{margin-top:44px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.alpha h3{font-size:1.1rem;margin-bottom:18px}
+.alpha-row{display:flex;flex-wrap:wrap;gap:8px}
+.alpha-row span{width:42px;height:42px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--cream);font-family:'Lora',serif;font-weight:600;font-size:1.1rem}
+.alpha-row span.sp{background:var(--red);color:#fff}
+
+/* literature */
+.lit{background:var(--ink);color:#f3ead9}
+.lit .head p{color:#bfb29f}
+.lit .eyebrow{color:var(--gold-light)}
+.lit-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:20px}
+.lit-card{border:1px solid rgba(226,184,92,.25);border-radius:var(--radius);padding:30px;background:rgba(255,255,255,.03)}
+.lit-card.feature{grid-row:span 2;background:linear-gradient(160deg,rgba(163,33,31,.55),rgba(163,33,31,.15));display:flex;flex-direction:column;justify-content:flex-end;min-height:360px}
+.lit-card .tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);font-weight:600}
+.lit-card h3{font-size:1.45rem;margin:10px 0}
+.lit-card.feature h3{font-size:2.2rem}
+.lit-card p{color:#cfc3b0;font-size:.95rem}
+
+/* lessons */
+.lessons-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.lesson{display:flex;gap:22px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.lesson .ic{flex:none;width:54px;height:54px;border-radius:14px;background:#f5e6cb;display:flex;align-items:center;justify-content:center;color:var(--red)}
+.lesson .ic svg{width:26px;height:26px}
+.lesson h3{font-size:1.2rem;margin-bottom:6px}
+.lesson p{color:var(--muted);font-size:.95rem}
+
+/* proverb */
+.proverb{background:linear-gradient(135deg,var(--red) 0%,var(--red-dark) 100%);color:#fff;text-align:center;padding:88px 0}
+.proverb blockquote{font-family:'Lora',serif;font-size:clamp(1.5rem,3.2vw,2.3rem);font-style:italic;max-width:860px;margin:0 auto;line-height:1.35}
+.proverb cite{display:block;margin-top:20px;font-style:normal;font-size:.95rem;color:var(--gold-light)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.contact-info p{color:var(--muted);margin-top:14px}
+form{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:34px;display:grid;gap:16px}
+label{font-size:.85rem;font-weight:600;display:grid;gap:7px}
+input,select,textarea{font:inherit;font-size:.95rem;padding:13px 15px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+form .btn{border:0;cursor:pointer;justify-self:start}
+.hidden{display:none}
+
+footer{border-top:1px solid var(--line);padding:30px 0;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:980px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .lit-grid{grid-template-columns:1fr 1fr}
+  .lit-card.feature{grid-column:span 2;grid-row:auto;min-height:260px}
+}
+@media (max-width:820px){
+  .links{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .links a{display:block;padding:14px 24px}
+  .burger{display:block}
+  .hero .wrap,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .emblem{max-width:260px;margin:0 auto}
+  .portrait{max-width:340px;aspect-ratio:1}
+  .lessons-grid{grid-template-columns:1fr}
+  section{padding:72px 0}
+}
+@media (max-width:520px){
+  .cards,.lit-grid{grid-template-columns:1fr}
+  .lit-card.feature{grid-column:auto}
+  .brand small{display:none}
+  .langs button{padding:6px 8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#a3211f"/><circle cx="50" cy="50" r="30" fill="none" stroke="#e2b85c" stroke-width="3"/><path d="M28 38h44M28 50h44M28 62h44M38 28v44M50 28v44M62 28v44" stroke="#e2b85c" stroke-width="2.5" stroke-linecap="round" clip-path="circle(30px at 50px 50px)"/></svg>
+      <span><b>Бердиева Рима</b><small data-i18n="brandSub"></small></span>
+    </a>
+    <ul class="links" id="links">
+      <li><a href="#about" data-i18n="navAbout"></a></li>
+      <li><a href="#language" data-i18n="navLang"></a></li>
+      <li><a href="#literature" data-i18n="navLit"></a></li>
+      <li><a href="#lessons" data-i18n="navLessons"></a></li>
+      <li><a href="#contact" data-i18n="navContact"></a></li>
+    </ul>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="ky">KG</button><button data-lang="ru">RU</button><button data-lang="en">EN</button><button data-lang="tr">TR</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="rv">
+        <span class="eyebrow" data-i18n="heroEyebrow"></span>
+        <h1 data-i18n-html="heroTitle"></h1>
+        <p data-i18n="heroText"></p>
+        <div class="btns">
+          <a href="#contact" class="btn primary" data-i18n="heroCta"></a>
+          <a href="#language" class="btn ghost" data-i18n="heroCta2"></a>
+        </div>
+      </div>
+      <div class="emblem rv" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="96" fill="none" stroke="#c99a3e" stroke-width="1.5" stroke-dasharray="3 6"/>
+          <circle cx="100" cy="100" r="84" fill="#fffaf1" stroke="#a3211f" stroke-width="2"/>
+          <g fill="none" stroke="#c99a3e" stroke-width="1.6">
+            <path d="M100 22c10 12 10 24 0 34-10-10-10-22 0-34zM100 178c10-12 10-24 0-34-10 10-10 22 0 34zM22 100c12-10 24-10 34 0-10 10-22 10-34 0zM178 100c-12-10-24-10-34 0 10 10 22 10 34 0z"/>
+            <path d="M45 45c14 2 22 10 22 22-12 0-20-8-22-22zM155 45c-14 2-22 10-22 22 12 0 20-8 22-22zM45 155c14-2 22-10 22-22-12 0-20 8-22 22zM155 155c-14-2-22-10-22-22 12 0 20 8 22 22z"/>
+          </g>
+          <circle cx="100" cy="100" r="42" fill="none" stroke="#a3211f" stroke-width="1.2" opacity=".5"/>
+        </svg>
+        <div class="letters">Ң Ө Ү</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ornament-line"></div>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="portrait rv">
+        <div class="mono">БР</div>
+        <div class="nm">Бердиева Рима</div>
+        <div class="rl" data-i18n="aboutRole"></div>
+      </div>
+      <div class="about-text rv">
+        <span class="eyebrow" data-i18n="navAbout"></span>
+        <div class="head" style="margin-bottom:24px"><h2 data-i18n="aboutTitle"></h2></div>
+        <p data-i18n="aboutP1"></p>
+        <p data-i18n="aboutP2"></p>
+        <div class="quote" data-i18n="aboutQuote"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="language">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="eyebrow" data-i18n="navLang"></span>
+        <h2 data-i18n="langTitle"></h2>
+        <p data-i18n="langText"></p>
+      </div>
+      <div class="cards">
+        <div class="card rv"><div class="big">36</div><h3 data-i18n="f1t"></h3><p data-i18n="f1p"></p></div>
+        <div class="card rv"><div class="big">Ң Ө Ү</div><h3 data-i18n="f2t"></h3><p data-i18n="f2p"></p></div>
+        <div class="card rv"><div class="big">8</div><h3 data-i18n="f3t"></h3><p data-i18n="f3p"></p></div>
+        <div class="card rv"><div class="big">KG</div><h3 data-i18n="f4t"></h3><p data-i18n="f4p"></p></div>
+      </div>
+      <div class="alpha rv">
+        <h3 data-i18n="alphaTitle"></h3>
+        <div class="alpha-row" id="alpha"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lit" id="literature">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="eyebrow" data-i18n="navLit"></span>
+        <h2 data-i18n="litTitle"></h2>
+        <p data-i18n="litText"></p>
+      </div>
+      <div class="lit-grid">
+        <div class="lit-card feature rv"><span class="tag" data-i18n="l1tag"></span><h3 data-i18n="l1t"></h3><p data-i18n="l1p"></p></div>
+        <div class="lit-card rv"><span class="tag" data-i18n="l2tag"></span><h3 data-i18n="l2t"></h3><p data-i18n="l2p"></p></div>
+        <div class="lit-card rv"><span class="tag" data-i18n="l3tag"></span><h3 data-i18n="l3t"></h3><p data-i18n="l3p"></p></div>
+        <div class="lit-card rv"><span class="tag" data-i18n="l4tag"></span><h3 data-i18n="l4t"></h3><p data-i18n="l4p"></p></div>
+        <div class="lit-card rv"><span class="tag" data-i18n="l5tag"></span><h3 data-i18n="l5t"></h3><p data-i18n="l5p"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lessons">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="eyebrow" data-i18n="navLessons"></span>
+        <h2 data-i18n="lesTitle"></h2>
+        <p data-i18n="lesText"></p>
+      </div>
+      <div class="lessons-grid">
+        <div class="lesson rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></svg></div><div><h3 data-i18n="s1t"></h3><p data-i18n="s1p"></p></div></div>
+        <div class="lesson rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2V5zM4 19a2 2 0 012-2h13"/></svg></div><div><h3 data-i18n="s2t"></h3><p data-i18n="s2p"></p></div></div>
+        <div class="lesson rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/></svg></div><div><h3 data-i18n="s3t"></h3><p data-i18n="s3p"></p></div></div>
+        <div class="lesson rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><div><h3 data-i18n="s4t"></h3><p data-i18n="s4p"></p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="proverb">
+    <div class="wrap rv">
+      <blockquote>«Билеги күчтүү бирди жыгат, билими күчтүү миңди жыгат»</blockquote>
+      <cite data-i18n="provCite"></cite>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-info rv">
+        <span class="eyebrow" data-i18n="navContact"></span>
+        <div class="head" style="margin-bottom:0"><h2 data-i18n="cTitle"></h2></div>
+        <p data-i18n="cText"></p>
+      </div>
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="rv">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <label><span data-i18n="fName"></span><input name="name" required></label>
+        <label><span data-i18n="fPhone"></span><input name="phone" type="tel" required></label>
+        <label><span data-i18n="fCourse"></span>
+          <select name="course">
+            <option data-i18n="s1t"></option><option data-i18n="s2t"></option><option data-i18n="s3t"></option><option data-i18n="s4t"></option>
+          </select>
+        </label>
+        <label><span data-i18n="fMsg"></span><textarea name="message"></textarea></label>
+        <button class="btn primary" type="submit" data-i18n="fSend"></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Бердиева Рима · <span data-i18n="brandSub"></span></span>
+    <span>Кыргызча · Русский · English · Türkçe</span>
+  </div>
+</footer>
+
+<script>
+const T = {
+ky:{
+ brandSub:"Кыргыз тили жана адабияты",
+ navAbout:"Мугалим",navLang:"Кыргыз тили",navLit:"Адабият",navLessons:"Сабактар",navContact:"Байланыш",
+ heroEyebrow:"Кыргыз тили жана адабияты",
+ heroTitle:"Эне тилдин сырын <em>бирге</em> ачалы",
+ heroText:"Кыргыз тили жана адабияты мугалими Бердиева Рима менен сабактар: грамматикадан тартып «Манаска» чейин.",
+ heroCta:"Сабакка жазылуу",heroCta2:"Көбүрөөк билүү",
+ aboutRole:"Кыргыз тили жана адабияты мугалими",
+ aboutTitle:"Тилди сүйүү менен үйрөтөм",
+ aboutP1:"Бердиева Рима — кыргыз тили жана адабияты мугалими. Анын сабактарында эрежелер жөн гана жатталбайт: окуучулар сөздүн маанисин, макалдын тереңдигин жана улуу акын-жазуучулардын дүйнөсүн ачышат.",
+ aboutP2:"Жеке жана топтук сабактар, мектеп окуучулары, абитуриенттер жана кыргыз тилин жаңыдан үйрөнүп жаткандар үчүн.",
+ aboutQuote:"«Тил — элдин жаны. Тилин билген элин билет.»",
+ langTitle:"Кыргыз тили жөнүндө",
+ langText:"Кыргыз тили — бай тарыхы бар, үндүү жана ыргактуу тил. Анын негизги өзгөчөлүктөрү менен таанышыңыз.",
+ f1t:"36 тамга",f1p:"Азыркы кыргыз алфавити кирилл жазуусуна негизделген жана 36 тамгадан турат.",
+ f2t:"Өзгөчө тамгалар",f2p:"Ң, Ө, Ү тамгалары кыргыз тилине мүнөздүү үндөрдү берет.",
+ f3t:"Үндүү тыбыштар",f3p:"Сегиз үндүү тыбыш жана үндөштүк закону тилге өзгөчө ыргак берет.",
+ f4t:"Мамлекеттик тил",f4p:"Кыргыз тили — Кыргыз Республикасынын мамлекеттик тили, түрк тилдер үй-бүлөсүнө кирет.",
+ alphaTitle:"Кыргыз алфавити",
+ litTitle:"Кыргыз адабиятынын казынасы",
+ litText:"Оозеки эпостон дүйнөлүк романга чейин: окуучулар менен бирге окуган жана талдаган чыгармалар.",
+ l1tag:"Эпос",l1t:"«Манас»",l1p:"Дүйнөдөгү эң көлөмдүү эпостордун бири. Баатыр Манастын, анын уулу Семетейдин жана небереси Сейтектин баяны — элдин эс тутуму.",
+ l2tag:"Жазуучу",l2t:"Чыңгыз Айтматов",l2p:"«Жамийла», «Ак кеме», «Кылым карытар бир күн» — дүйнө окурмандарына кыргыз элин тааныткан чыгармалар.",
+ l3tag:"Акын-төкмө",l3t:"Токтогул Сатылганов",l3p:"Элдик ырчылыктын туу чокусу, комуз менен ырдаган улуу акын.",
+ l4tag:"Акын",l4t:"Алыкул Осмонов",l4p:"Кыргыз лирикасынын жаркын өкүлү, жаратылыш жана жашоо жөнүндө терең ырлардын автору.",
+ l5tag:"Элдик мурас",l5t:"Макал-лакаптар",l5p:"Элдин акылмандыгы кыска сөздө: ар бир макал — бир сабак.",
+ lesTitle:"Сабактардын түрлөрү",
+ lesText:"Ар бир окуучунун деңгээлине жана максатына жараша программа түзүлөт.",
+ s1t:"Грамматика жана сабаттуу жазуу",s1p:"Эрежелерди түшүнүү, катасыз жазуу жана туура сүйлөө.",
+ s2t:"Адабият жана чыгарманы талдоо",s2p:"Чыгармаларды окуу, талдоо, дил баян жана эссе жазуу.",
+ s3t:"ЖРТга даярдык",s3p:"Жалпы республикалык тестирлөөгө системалуу даярдык жана тесттик тапшырмалар.",
+ s4t:"Кыргыз тили башталгычтар үчүн",s4p:"Кыргыз тилин нөлдөн үйрөнүп жаткан орус тилдүү жана чет элдик окуучуларга.",
+ provCite:"— Кыргыз макалы",
+ cTitle:"Сабакка жазылуу",
+ cText:"Форманы толтуруңуз — сиз менен байланышып, ыңгайлуу убакытты макулдашабыз.",
+ fName:"Аты-жөнүңүз",fPhone:"Телефон же WhatsApp",fCourse:"Кайсы сабак кызыктырат?",fMsg:"Билдирүү (милдеттүү эмес)",fSend:"Жөнөтүү"
+},
+ru:{
+ brandSub:"Кыргызский язык и литература",
+ navAbout:"Учитель",navLang:"Кыргызский язык",navLit:"Литература",navLessons:"Занятия",navContact:"Контакты",
+ heroEyebrow:"Кыргызский язык и литература",
+ heroTitle:"Откроем тайны родного языка <em>вместе</em>",
+ heroText:"Занятия с учителем кыргызского языка и литературы Римой Бердиевой: от грамматики до эпоса «Манас».",
+ heroCta:"Записаться на занятие",heroCta2:"Узнать больше",
+ aboutRole:"Учитель кыргызского языка и литературы",
+ aboutTitle:"Учу языку с любовью",
+ aboutP1:"Рима Бердиева — учитель кыргызского языка и литературы. На её уроках правила не просто заучивают: ученики открывают смысл слова, глубину пословиц и мир великих поэтов и писателей.",
+ aboutP2:"Индивидуальные и групповые занятия для школьников, абитуриентов и тех, кто только начинает изучать кыргызский язык.",
+ aboutQuote:"«Язык — душа народа. Кто знает язык, тот знает народ.»",
+ langTitle:"О кыргызском языке",
+ langText:"Кыргызский язык — звучный и ритмичный язык с богатой историей. Познакомьтесь с его главными особенностями.",
+ f1t:"36 букв",f1p:"Современный кыргызский алфавит основан на кириллице и состоит из 36 букв.",
+ f2t:"Особые буквы",f2p:"Буквы Ң, Ө, Ү передают звуки, характерные для кыргызского языка.",
+ f3t:"Гласные звуки",f3p:"Восемь гласных и закон сингармонизма придают языку особую мелодичность.",
+ f4t:"Государственный язык",f4p:"Кыргызский — государственный язык Кыргызской Республики, входит в семью тюркских языков.",
+ alphaTitle:"Кыргызский алфавит",
+ litTitle:"Сокровищница кыргызской литературы",
+ litText:"От устного эпоса до мирового романа: произведения, которые мы читаем и разбираем с учениками.",
+ l1tag:"Эпос",l1t:"«Манас»",l1p:"Один из самых объёмных эпосов в мире. Сказание о богатыре Манасе, его сыне Семетее и внуке Сейтеке — память народа.",
+ l2tag:"Писатель",l2t:"Чингиз Айтматов",l2p:"«Джамиля», «Белый пароход», «И дольше века длится день» — книги, открывшие кыргызский народ всему миру.",
+ l3tag:"Акын-импровизатор",l3t:"Токтогул Сатылганов",l3p:"Вершина народного песенного искусства, великий акын, певший под комуз.",
+ l4tag:"Поэт",l4t:"Алыкул Осмонов",l4p:"Яркий представитель кыргызской лирики, автор глубоких стихов о природе и жизни.",
+ l5tag:"Народное наследие",l5t:"Пословицы и поговорки",l5p:"Мудрость народа в нескольких словах: каждая пословица — это урок.",
+ lesTitle:"Виды занятий",
+ lesText:"Программа составляется с учётом уровня и цели каждого ученика.",
+ s1t:"Грамматика и грамотное письмо",s1p:"Понимание правил, письмо без ошибок и правильная речь.",
+ s2t:"Литература и анализ произведений",s2p:"Чтение и разбор произведений, сочинения и эссе.",
+ s3t:"Подготовка к ОРТ",s3p:"Системная подготовка к общереспубликанскому тестированию и тестовые задания.",
+ s4t:"Кыргызский для начинающих",s4p:"Для русскоязычных и иностранных учеников, изучающих кыргызский с нуля.",
+ provCite:"— Кыргызская пословица: «Сильный рукой одолеет одного, сильный знанием — тысячу»",
+ cTitle:"Записаться на занятие",
+ cText:"Заполните форму — мы свяжемся с вами и договоримся об удобном времени.",
+ fName:"Ваше имя",fPhone:"Телефон или WhatsApp",fCourse:"Какое занятие вас интересует?",fMsg:"Сообщение (необязательно)",fSend:"Отправить"
+},
+en:{
+ brandSub:"Kyrgyz Language & Literature",
+ navAbout:"Teacher",navLang:"Kyrgyz language",navLit:"Literature",navLessons:"Lessons",navContact:"Contact",
+ heroEyebrow:"Kyrgyz Language & Literature",
+ heroTitle:"Discover the secrets of the Kyrgyz language <em>together</em>",
+ heroText:"Lessons with Kyrgyz language and literature teacher Rima Berdieva: from grammar to the Manas epic.",
+ heroCta:"Book a lesson",heroCta2:"Learn more",
+ aboutRole:"Kyrgyz language and literature teacher",
+ aboutTitle:"Teaching the language with love",
+ aboutP1:"Rima Berdieva teaches Kyrgyz language and literature. In her lessons, rules aren't just memorised: students discover the meaning of words, the depth of proverbs and the world of great poets and writers.",
+ aboutP2:"Individual and group lessons for school students, university applicants and anyone just starting to learn Kyrgyz.",
+ aboutQuote:"“Language is the soul of a people. Know the language, and you know the people.”",
+ langTitle:"About the Kyrgyz language",
+ langText:"Kyrgyz is a resonant, rhythmic language with a rich history. Meet its key features.",
+ f1t:"36 letters",f1p:"The modern Kyrgyz alphabet is based on Cyrillic and has 36 letters.",
+ f2t:"Special letters",f2p:"The letters Ң, Ө and Ү represent sounds characteristic of Kyrgyz.",
+ f3t:"Vowel sounds",f3p:"Eight vowels and the law of vowel harmony give the language its distinctive melody.",
+ f4t:"State language",f4p:"Kyrgyz is the state language of the Kyrgyz Republic and belongs to the Turkic language family.",
+ alphaTitle:"The Kyrgyz alphabet",
+ litTitle:"Treasures of Kyrgyz literature",
+ litText:"From oral epic to world-famous novels: the works we read and discuss in class.",
+ l1tag:"Epic",l1t:"Manas",l1p:"One of the longest epics in the world. The tale of the hero Manas, his son Semetei and grandson Seitek is the memory of a nation.",
+ l2tag:"Writer",l2t:"Chingiz Aitmatov",l2p:"Jamilia, The White Ship, The Day Lasts More Than a Hundred Years — books that introduced the Kyrgyz people to the world.",
+ l3tag:"Improvising bard",l3t:"Toktogul Satylganov",l3p:"The summit of folk song, a great akyn who sang to the komuz.",
+ l4tag:"Poet",l4t:"Alykul Osmonov",l4p:"A brilliant voice of Kyrgyz lyric poetry, author of profound poems about nature and life.",
+ l5tag:"Folk heritage",l5t:"Proverbs and sayings",l5p:"A people's wisdom in a few words: every proverb is a lesson.",
+ lesTitle:"Types of lessons",
+ lesText:"Each programme is built around the student's level and goals.",
+ s1t:"Grammar and correct writing",s1p:"Understanding the rules, writing without mistakes and speaking correctly.",
+ s2t:"Literature and text analysis",s2p:"Reading and analysing works, writing compositions and essays.",
+ s3t:"National test (ORT) preparation",s3p:"Structured preparation for the national university entrance test, with practice tasks.",
+ s4t:"Kyrgyz for beginners",s4p:"For Russian-speaking and international students learning Kyrgyz from scratch.",
+ provCite:"— Kyrgyz proverb: “The strong of arm defeats one; the strong of mind defeats a thousand.”",
+ cTitle:"Book a lesson",
+ cText:"Fill in the form and we'll get in touch to arrange a convenient time.",
+ fName:"Your name",fPhone:"Phone or WhatsApp",fCourse:"Which lesson interests you?",fMsg:"Message (optional)",fSend:"Send"
+},
+tr:{
+ brandSub:"Kırgız Dili ve Edebiyatı",
+ navAbout:"Öğretmen",navLang:"Kırgızca",navLit:"Edebiyat",navLessons:"Dersler",navContact:"İletişim",
+ heroEyebrow:"Kırgız Dili ve Edebiyatı",
+ heroTitle:"Kırgızcanın sırlarını <em>birlikte</em> keşfedelim",
+ heroText:"Kırgız dili ve edebiyatı öğretmeni Rima Berdieva ile dersler: dilbilgisinden Manas destanına kadar.",
+ heroCta:"Derse kaydol",heroCta2:"Daha fazla bilgi",
+ aboutRole:"Kırgız dili ve edebiyatı öğretmeni",
+ aboutTitle:"Dili sevgiyle öğretiyorum",
+ aboutP1:"Rima Berdieva, Kırgız dili ve edebiyatı öğretmenidir. Derslerinde kurallar sadece ezberlenmez: öğrenciler kelimenin anlamını, atasözlerinin derinliğini ve büyük şair ve yazarların dünyasını keşfeder.",
+ aboutP2:"Okul öğrencileri, üniversite adayları ve Kırgızcayı yeni öğrenmeye başlayanlar için bireysel ve grup dersleri.",
+ aboutQuote:"“Dil, milletin ruhudur. Dilini bilen, milletini bilir.”",
+ langTitle:"Kırgızca hakkında",
+ langText:"Kırgızca, zengin bir geçmişe sahip, ahenkli ve ritmik bir dildir. Temel özellikleriyle tanışın.",
+ f1t:"36 harf",f1p:"Günümüz Kırgız alfabesi Kiril yazısına dayanır ve 36 harften oluşur.",
+ f2t:"Özel harfler",f2p:"Ң, Ө ve Ү harfleri Kırgızcaya özgü sesleri karşılar.",
+ f3t:"Ünlü sesler",f3p:"Sekiz ünlü ve ünlü uyumu kuralı dile kendine özgü bir ahenk verir.",
+ f4t:"Resmî dil",f4p:"Kırgızca, Kırgız Cumhuriyeti'nin devlet dilidir ve Türk dilleri ailesine aittir.",
+ alphaTitle:"Kırgız alfabesi",
+ litTitle:"Kırgız edebiyatının hazineleri",
+ litText:"Sözlü destandan dünyaca ünlü romanlara: öğrencilerle birlikte okuyup incelediğimiz eserler.",
+ l1tag:"Destan",l1t:"Manas",l1p:"Dünyanın en uzun destanlarından biri. Kahraman Manas, oğlu Semetey ve torunu Seytek'in hikâyesi bir milletin hafızasıdır.",
+ l2tag:"Yazar",l2t:"Cengiz Aytmatov",l2p:"Cemile, Beyaz Gemi, Gün Olur Asra Bedel — Kırgız halkını dünyaya tanıtan eserler.",
+ l3tag:"Doğaçlama ozan",l3t:"Toktogul Satılganov",l3p:"Halk şarkı geleneğinin zirvesi, komuz eşliğinde söyleyen büyük akın.",
+ l4tag:"Şair",l4t:"Alıkul Osmonov",l4p:"Kırgız lirik şiirinin parlak temsilcisi, doğa ve hayat üzerine derin şiirlerin yazarı.",
+ l5tag:"Halk mirası",l5t:"Atasözleri ve deyimler",l5p:"Halkın bilgeliği birkaç kelimede: her atasözü bir derstir.",
+ lesTitle:"Ders türleri",
+ lesText:"Program, her öğrencinin seviyesine ve hedefine göre hazırlanır.",
+ s1t:"Dilbilgisi ve doğru yazım",s1p:"Kuralları anlamak, hatasız yazmak ve doğru konuşmak.",
+ s2t:"Edebiyat ve metin çözümlemesi",s2p:"Eserleri okuma ve inceleme, kompozisyon ve deneme yazma.",
+ s3t:"Ulusal sınava (ORT) hazırlık",s3p:"Ülke çapındaki üniversite giriş sınavına sistemli hazırlık ve test çalışmaları.",
+ s4t:"Yeni başlayanlar için Kırgızca",s4p:"Kırgızcayı sıfırdan öğrenen Rusça konuşan ve yabancı öğrenciler için.",
+ provCite:"— Kırgız atasözü: “Bileği güçlü olan birini yener, bilgisi güçlü olan binini yener.”",
+ cTitle:"Derse kaydol",
+ cText:"Formu doldurun, sizinle iletişime geçip uygun bir zaman belirleyelim.",
+ fName:"Adınız",fPhone:"Telefon veya WhatsApp",fCourse:"Hangi ders ilginizi çekiyor?",fMsg:"Mesaj (isteğe bağlı)",fSend:"Gönder"
+}};
+
+const ALPHA="А Б В Г Д Е Ё Ж З И Й К Л М Н Ң О Ө П Р С Т У Ү Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я".split(" ");
+document.getElementById("alpha").innerHTML=ALPHA.map(l=>`<span class="${"ҢӨҮ".includes(l)?"sp":""}">${l}</span>`).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+function setLang(lang){
+  const d=T[lang]||T.ky;
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(d[k]!=null)el.textContent=d[k];});
+  document.querySelectorAll("[data-i18n-html]").forEach(el=>{const k=el.dataset.i18nHtml;if(d[k]!=null)el.innerHTML=d[k];});
+  document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===lang));
+  document.title=(lang==="ky"||lang==="ru"?"Бердиева Рима — ":"Rima Berdieva — ")+d.brandSub;
+  try{localStorage.setItem("lang",lang)}catch(e){}
+}
+document.querySelectorAll(".langs button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+let start="ky";
+try{start=localStorage.getItem("lang")||start}catch(e){}
+const q=new URLSearchParams(location.search).get("lang");
+if(q&&T[q])start=q;
+setLang(start);
+
+const links=document.getElementById("links");
+document.getElementById("burger").addEventListener("click",()=>links.classList.toggle("open"));
+links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>links.classList.remove("open")));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
